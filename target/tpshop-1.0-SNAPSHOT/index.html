@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Mini Shop - Choisir un produit</title>
+  </head>
+  <body>
+    <h1>Mini Shop - Choisir un produit</h1>
+    <form action="MiniShopServFull" method="POST">
+
+      <label>Choisir un produit :</label>
+      <select name="product">
+        <option value="">-- Sélectionner --</option>
+        <option value="980001">Laptop (1095$)</option>
+        <option value="980005">Phone (11500.99$)</option>
+        <option value="980025">Computer (2095.99$)</option>
+        <option value="980030">10Gb Ram (59.95$)</option>
+        <option value="986710">Printer Cable (15.98$)</option>
+        <option value="985510">24 inch Monitor (595$)</option>
+      </select>
+
+      <br><br>
+
+      <label>Quantité :</label>
+      <input type="number" name="quantity" value="1" min="1" max="10"/>
+
+      <br><br>
+
+      <button type="submit">Ajouter au panier</button>
+
+    </form>
+  </body>
+</html>

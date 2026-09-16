@@ -1,0 +1,12 @@
+com\mycompany\tpshop\resources\JakartaEE10Resource.class
+model\CartItem.class
+EJB\MiniShopFull.class
+dao\OrderDAO.class
+servlets\MiniShopServFull.class
+dao\ProductDAOImpl.class
+entity\Product.class
+com\mycompany\tpshop\JakartaRestConfiguration.class
+dao\OrderDAOImpl.class
+entity\Order.class
+EJB\MiniShopEJB.class
+dao\ProductDAO.class
